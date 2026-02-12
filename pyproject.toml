@@ -1,0 +1,26 @@
+[project]
+name = "vibecode"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Andrew Aliaj",email = "andyaliaj@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "sec-edgar-downloader (>=5.1.0,<6.0.0)",
+    "openai (>=2.20.0,<3.0.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "beautifulsoup4 (>=4.14.3,<5.0.0)",
+    "lxml (>=6.0.2,<7.0.0)",
+    "click (>=8.3.1,<9.0.0)",
+    "streamlit (>=1.54.0,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "vibecode", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
